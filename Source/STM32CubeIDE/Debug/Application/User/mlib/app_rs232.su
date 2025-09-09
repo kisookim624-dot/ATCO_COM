@@ -1,0 +1,10 @@
+../Application/User/mlib/app_rs232.c:46:9:RS232_Get_AddrOfRx	4	static
+../Application/User/mlib/app_rs232.c:51:14:CRC_Get_CRC32	24	static
+../Application/User/mlib/app_rs232.c:63:9:General_Data_Verify	32	static
+../Application/User/mlib/app_rs232.c:93:6:rs232_task_process	24	static
+../Application/User/mlib/app_rs232.c:153:6:SetDBGBridgeMode	16	static
+../Application/User/mlib/app_rs232.c:158:16:GetDBGBridgeMode	4	static
+../Application/User/mlib/app_rs232.c:163:6:DBGInitRevData	8	static
+../Application/User/mlib/app_rs232.c:168:9:DBGRevData	16	static
+../Application/User/mlib/app_rs232.c:173:6:DBGPushData	16	static
+../Application/User/mlib/app_rs232.c:178:6:DBGRevTimeOut	8	static

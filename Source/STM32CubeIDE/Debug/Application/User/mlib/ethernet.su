@@ -1,0 +1,10 @@
+../Application/User/mlib/ethernet.c:104:6:wizchip_cris_enter	8	static
+../Application/User/mlib/ethernet.c:122:6:wizchip_cris_exit	16	static
+../Application/User/mlib/ethernet.c:136:6:wizchip_cris_create	8	static
+../Application/User/mlib/ethernet.c:172:6:wizchip_init	64	static
+../Application/User/mlib/ethernet.c:300:8:ethernet_init	16	static
+../Application/User/mlib/ethernet.c:315:9:bsp_eth_init	16	static
+../Application/User/mlib/ethernet.c:334:6:Ethernet_Ip_Setting_Proc	16	static
+../Application/User/mlib/ethernet.c:371:10:Ethernet_Udp_Port_Get_Proc	24	static
+../Application/User/mlib/ethernet.c:396:6:ethernet_rx_proc	16	static
+../Application/User/mlib/ethernet.c:437:6:UsrCmd_Eth_IP	32	static

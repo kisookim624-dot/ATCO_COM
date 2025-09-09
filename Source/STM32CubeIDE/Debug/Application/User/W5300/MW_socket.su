@@ -1,0 +1,12 @@
+../Application/User/W5300/MW_socket.c:84:8:MW_socket	24	static
+../Application/User/W5300/MW_socket.c:187:8:MW_close	40	static
+../Application/User/W5300/MW_socket.c:237:8:MW_listen	16	static
+../Application/User/W5300/MW_socket.c:258:8:MW_connect	32	static
+../Application/User/W5300/MW_socket.c:298:8:MW_disconnect	16	static
+../Application/User/W5300/MW_socket.c:318:9:MW_send	32	static
+../Application/User/W5300/MW_socket.c:390:9:MW_recv	40	static
+../Application/User/W5300/MW_socket.c:506:9:MW_sendto	32	static
+../Application/User/W5300/MW_socket.c:609:9:MW_recvfrom	48	static
+../Application/User/W5300/MW_socket.c:867:9:MW_ctlsocket	32	static
+../Application/User/W5300/MW_socket.c:914:9:MW_setsockopt	32	static
+../Application/User/W5300/MW_socket.c:968:8:MW_getsockopt	32	static

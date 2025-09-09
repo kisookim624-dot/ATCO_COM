@@ -1,0 +1,13 @@
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/usart.c:48:6:MX_UART4_Init	8	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/usart.c:79:6:MX_USART1_UART_Init	8	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/usart.c:113:6:MX_USART2_UART_Init	8	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/usart.c:144:6:MX_USART3_UART_Init	8	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/usart.c:175:6:MX_USART6_UART_Init	8	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/usart.c:209:6:HAL_UART_MspInit	208	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/usart.c:401:6:HAL_UART_MspDeInit	16	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/usart.c:512:6:HAL_UART_TxCpltCallback	16	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/usart.c:536:6:USendData	24	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/usart.c:597:6:mprintf_Init	4	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/usart.c:606:6:mprintf	32	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/usart.c:658:6:MprintfSendByteINT	16	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/usart.c:674:6:Bsp_USART1_Send	16	static

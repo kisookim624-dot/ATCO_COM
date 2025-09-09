@@ -1,0 +1,10 @@
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/spi.c:61:6:MX_SPI1_Init	8	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/spi.c:102:6:MX_SPI2_Init	8	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/spi.c:138:6:MX_SPI4_Init	8	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/spi.c:174:6:MX_SPI5_Init	8	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/spi.c:210:6:HAL_SPI_MspInit	88	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/spi.c:438:6:HAL_SPI_MspDeInit	16	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/spi.c:542:6:HAL_SPI_TxCpltCallback	16	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/spi.c:605:6:HAL_SPI_AbortCpltCallback	16	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/spi.c:682:6:ForceInterval	24	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/spi.c:707:6:spi_tx	32	static

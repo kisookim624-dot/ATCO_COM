@@ -1,0 +1,10 @@
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/board.c:64:6:Set_board_location	16	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/board.c:97:9:Get_board_location	4	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/board.c:108:6:Check_FW_CRC	8	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/board.c:131:6:Check_System_CLK	8	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/board.c:146:6:Clear_System_CLK_err_cnt	4	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/board.c:157:6:Check_Voltage	16	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/board.c:206:6:Check_board_status	8	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/board.c:225:6:Check_temperature	16	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/board.c:250:6:Check_RAM	4	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/board.c:261:6:Check_Register	4	static

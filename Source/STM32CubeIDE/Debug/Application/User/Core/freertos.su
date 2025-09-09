@@ -1,0 +1,17 @@
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/freertos.c:275:6:MX_FREERTOS_Init	8	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/freertos.c:414:6:st_rs232	16	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/freertos.c:429:6:st_ethernet_rx	16	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/freertos.c:445:6:st_tcms_tx	16	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/freertos.c:460:6:st_spi_tx	16	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/freertos.c:475:6:st_spi_rx	16	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/freertos.c:490:6:st_can1_tx	16	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/freertos.c:505:6:st_can1_rx	16	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/freertos.c:520:6:st_dec_can_tx	16	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/freertos.c:536:6:st_can2_rx	16	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/freertos.c:552:6:st_temper_rx	16	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/freertos.c:568:6:st_uart6	16	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/freertos.c:583:6:st_dgns_tx	16	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/freertos.c:593:6:WDT_100ms_Callback	16	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/freertos.c:602:6:POWER_MONITOR_Callback	16	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/freertos.c:610:6:DEBUG_Callback	16	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/freertos.c:620:6:ACC_Callback	16	static

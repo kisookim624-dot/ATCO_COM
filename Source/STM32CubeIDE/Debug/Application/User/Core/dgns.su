@@ -1,0 +1,13 @@
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/dgns.c:58:13:dgns_net_init	24	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/dgns.c:110:13:dgns_w5300_reset	4	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/dgns.c:118:13:dgns_w5300_init	8	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/dgns.c:123:6:dgns_ethernet_init	8	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/dgns.c:137:6:Dgns_Process	8	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/dgns.c:147:9:Dgns_To_Cpu_Sdr_Proc	32	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/dgns.c:208:19:Dgns_Sdr_Recv_Proc	64	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/dgns.c:326:12:Dgns_Sdr_Pkt_Check	40	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/dgns.c:357:6:Dgns_Rx_Buf_Proc	16	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/dgns.c:369:6:dgns_tx_proc	528	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/dgns.c:404:8:Cpu_To_Dgns_Sd_Proc	24	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/dgns.c:434:6:Cpu_Dgns_Sd_Data_Make	24	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/dgns.c:474:13:Dgns_Sdp_Send	64	static

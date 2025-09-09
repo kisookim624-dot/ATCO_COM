@@ -1,0 +1,5 @@
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/i2c.c:34:6:MX_I2C4_Init	8	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/i2c.c:77:6:HAL_I2C_MspInit	176	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/i2c.c:117:6:HAL_I2C_MspDeInit	16	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/i2c.c:154:6:tmp100_init	16	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/i2c.c:180:6:temp_proc	24	static

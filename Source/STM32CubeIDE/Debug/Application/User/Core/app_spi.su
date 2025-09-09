@@ -1,0 +1,6 @@
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/app_spi.c:104:6:Init_Spi_Trailer	88	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/app_spi.c:139:6:spi_tx_proc	2600	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/app_spi.c:370:6:spi_rx_proc	16	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/app_spi.c:402:6:Spi_rx_data_process	528	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/app_spi.c:519:9:Packet_Verify	40	static
+D:/1. PROJECT/18. Seoul_LINE5_8/1. Source Code/COM/Source/Core/Src/app_spi.c:590:9:CRC_check	32	static

@@ -1,0 +1,4 @@
+../Application/User/mlib/rbuff.c:12:6:rbuf_put	24	static
+../Application/User/mlib/rbuff.c:25:5:rbuf_get	32	static
+../Application/User/mlib/rbuff.c:42:5:rbuf_isin	16	static
+../Application/User/mlib/rbuff.c:48:6:rbuf_init	16	static

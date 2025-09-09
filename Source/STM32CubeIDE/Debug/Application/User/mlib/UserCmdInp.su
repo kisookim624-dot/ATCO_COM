@@ -1,0 +1,17 @@
+../Application/User/mlib/UserCmdInp.c:155:13:UsrCmd_Parse_Input	48	static
+../Application/User/mlib/UserCmdInp.c:192:6:UsrCmd_Parse_Command	40	static
+../Application/User/mlib/UserCmdInp.c:259:6:UsrCmd_Help	16	static
+../Application/User/mlib/UserCmdInp.c:272:6:UsrCmd_Version	16	static
+../Application/User/mlib/UserCmdInp.c:303:6:UserCmd_DBG_Flag_Save	4	static
+../Application/User/mlib/UserCmdInp.c:314:6:UserCmd_DBG_Flag_Restore	4	static
+../Application/User/mlib/UserCmdInp.c:322:6:UserCmd_All_Clear	4	static
+../Application/User/mlib/UserCmdInp.c:333:14:Send_ClearLine	32	static
+../Application/User/mlib/UserCmdInp.c:353:14:Send_PrevCmdLine	16	static
+../Application/User/mlib/UserCmdInp.c:368:21:UsrCmd_Process_DirectionKey	32	static
+../Application/User/mlib/UserCmdInp.c:411:1:UsrCmd_Process_UpKey	24	static
+../Application/User/mlib/UserCmdInp.c:472:1:UsrCmd_Process_DownKey	40	static
+../Application/User/mlib/UserCmdInp.c:519:1:UsrCmd_Process_LastChar	24	static
+../Application/User/mlib/UserCmdInp.c:572:6:String_Cnvt_ToUpper	24	static
+../Application/User/mlib/UserCmdInp.c:590:6:String_Assort_Word	32	static
+../Application/User/mlib/UserCmdInp.c:658:8:String_Cmpr_CaseInsens	32	static
+../Application/User/mlib/UserCmdInp.c:716:8:Memory08_Copy_TillZero	32	static
